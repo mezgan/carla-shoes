@@ -290,6 +290,9 @@ footer .logo{color:var(--ivory);font-size:1.25rem}
 /* page produit */
 #ppage{padding-top:150px}
 .pd .gal{border-radius:16px;overflow:hidden}
+/* le fond flou reste dans le cadre de la photo (sinon il recouvre le nom et le prix sur mobile) */
+.ph{position:relative;isolation:isolate}
+@media(max-width:820px){.pd .gal{position:relative;top:auto}}
 .opts button{min-width:52px;min-height:46px;border-radius:10px;transition:background .2s,color .2s,border-color .2s}
 .opts button:hover{border-color:var(--brass)}
 #so.need{animation:shake .4s}
